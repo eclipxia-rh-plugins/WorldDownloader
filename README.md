@@ -32,6 +32,7 @@ Not saved yet: entities, player inventory, lighting, heightmaps, custom dimensio
 | 1.21.4    | `1.21.4/`  | Mojmap + Parchment  |
 | 1.21.11   | `1.21.11/` | Mojmap + Parchment  |
 | 26.2      | `26.2/`    | none (unobfuscated) |
+| 26.4.1    | `26.4.1/`  | none (unobfuscated) |
 
 Each version is built as its own jar: `WorldDownloader-<minecraft version>-<plugin version>.jar`.
 

@@ -3,7 +3,7 @@
 Detailed docs are in `docs/` (architecture, save format, development).
 
 RusherHack plugin that saves the chunks the server sends you into a local singleplayer world (`.minecraft/saves/<name>/`).
-Targets **26.2, 1.21.11 and 1.21.4** (mojmap, Fabric, RusherHack API `<mc>-SNAPSHOT`).
+Targets **26.4.1, 26.2, 1.21.11 and 1.21.4** (mojmap, Fabric, RusherHack API `<mc>-SNAPSHOT`).
 
 ## Status (2026-11-04)
 - All three versions **compile and build**.
